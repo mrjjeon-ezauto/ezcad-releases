@@ -1,19 +1,19 @@
 {
-  "version": "0.10.0",
-  "notes": "v0.10.0: 정밀 작도(극좌표 추적 F10, 객체 스냅 추적 F11, 접점 스냅, 제도 설정 OS, 단위 UN) + 고급 편집(PE, AL, OVERKILL, PU, 그룹 G, 빠른 선택 QS, 찾기 FIND, 경계 BO, 세로좌표·빠른 치수, 표 TABLE, 가리기 WIPEOUT)",
-  "pub_date": "2026-12-15T16:05:29Z",
+  "version": "1.0.0",
+  "notes": "v1.0.0 쉬운 3D: 상자·원통·원뿔·구·토러스·쐐기, 돌출(EXT)·회전(REV), 합치기·빼기·교차, 3D 궤도 보기(3DO, 음영/숨김/X레이), 3D 이동·회전, 질량 특성, 3D→2D 투상도 자동 생성(VB, 숨은선 포함), 평면 투영(FLATSHOT)",
+  "pub_date": "2026-12-15T16:31:55Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNFBrQlNWSy9qSmM0MjBVNkg0Mkw2UFJRTlBaOU9VS2QrYXJJb2JMRTh4N3pmZzB5MG5uSFh6c0JrYU93eHQwSmxhc01KN3huZmVVVys3Nmc4MVFPZHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzUwNzI4CWZpbGU6RVpDQURfMC4xMC4wX3VuaXZlcnNhbC5hcHAudGFyLmd6CjA3dXlHSy9pcXYrQkl0M1FOTU8yaTlyWkYxazlTVFlxZlAyRkcxaVBMY2FDcUNHL241REQ4ME02U2p2ajRkcnN1OWlMdVgwTjFVTXVjQ1FPODJ2L0J3PT0K",
-      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v0.10.0/EZCAD_0.10.0_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNEpUd3M1NTNHYWRUZ3N5OC96Z3BmQnYvMzJKRWo3L3AzbGMxc2I1ZXFRU3hNakExME1BUGVrZmVkS243eEo0eWhsSUl0aHl6b2FhMXdGNzExNW44L3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzUyMzE1CWZpbGU6RVpDQURfMS4wLjBfdW5pdmVyc2FsLmFwcC50YXIuZ3oKamlKY3FrVTBicTg1SWlHSWdTNEZMaTFYRkdzWHdvQmYvOGpDRUROZk9JVUhJbEdTRG90MmpybDFldWZEdmdQTGlydlBTbmtpMk52OUJSUzNjNGlyQVE9PQo=",
+      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v1.0.0/EZCAD_1.0.0_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNFBrQlNWSy9qSmM0MjBVNkg0Mkw2UFJRTlBaOU9VS2QrYXJJb2JMRTh4N3pmZzB5MG5uSFh6c0JrYU93eHQwSmxhc01KN3huZmVVVys3Nmc4MVFPZHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzUwNzI4CWZpbGU6RVpDQURfMC4xMC4wX3VuaXZlcnNhbC5hcHAudGFyLmd6CjA3dXlHSy9pcXYrQkl0M1FOTU8yaTlyWkYxazlTVFlxZlAyRkcxaVBMY2FDcUNHL241REQ4ME02U2p2ajRkcnN1OWlMdVgwTjFVTXVjQ1FPODJ2L0J3PT0K",
-      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v0.10.0/EZCAD_0.10.0_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNEpUd3M1NTNHYWRUZ3N5OC96Z3BmQnYvMzJKRWo3L3AzbGMxc2I1ZXFRU3hNakExME1BUGVrZmVkS243eEo0eWhsSUl0aHl6b2FhMXdGNzExNW44L3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzUyMzE1CWZpbGU6RVpDQURfMS4wLjBfdW5pdmVyc2FsLmFwcC50YXIuZ3oKamlKY3FrVTBicTg1SWlHSWdTNEZMaTFYRkdzWHdvQmYvOGpDRUROZk9JVUhJbEdTRG90MmpybDFldWZEdmdQTGlydlBTbmtpMk52OUJSUzNjNGlyQVE9PQo=",
+      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v1.0.0/EZCAD_1.0.0_universal.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNEtyaXNTaEZTdCtncURpM1ovRVpubllGMHBaMkxpVHJ3WXNZVWE0a0JLc0NrcnpNNzhIcGdJSTNqbTlqWXcrYmZSRFJtTGxnSm1QdSsyVW5ENXBnVFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzUwNzI5CWZpbGU6RVpDQURfMC4xMC4wX3g2NC1zZXR1cC5leGUKK3BVNEZZditpbmppeGdMRFBhSTlKWmt3Y21CaCtkTWIrYWhQRUJCcGhLYUZjdFJ5V1FueTFwc21Mb3R5emtYMmZralpJdk5pMDFvVUFnTEQvUDA1Q3c9PQo=",
-      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v0.10.0/EZCAD_0.10.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNEFMUTV4eEVQNjdyak5QT1Y2NFJydXdJbVIwL0l5V1REenVlNVQ3RnNXdGJXd0hRV01zN3hWYTZydTEwWTZNNFVBUVZJUzlQbVFIdktIMkxpbGtyeWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzUyMzE1CWZpbGU6RVpDQURfMS4wLjBfeDY0LXNldHVwLmV4ZQpJeGhVdGo0dFJnMGM1Qk1PN2hQWENkZDJRMlpXL3plVEFCdXFEdkI2YTlVOEpCOW1OdDF1MnI5cldoZW0wMDhWUHBwWGU4dURnMlFXblI5WnkzS3NBZz09Cg==",
+      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v1.0.0/EZCAD_1.0.0_x64-setup.exe"
     }
   }
 }
