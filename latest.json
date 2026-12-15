@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "notes": "출력(PDF 저장·인쇄), PDF 가져오기, 단축키 설정, 새 아이콘",
+  "pub_date": "2026-12-15T11:00:41Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNERaSEpaZURxWVBRQXpVdndUSjFNSUZoejl2SmFWQlpMR3NMUkVJZllGcjE3OHFKd3lBeFJpdlA2NGVkUlhjY25qU3o2N0R5eHFvcnFVN3RZQnpoRndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzMyNDQxCWZpbGU6RVpDQURfMC4yLjBfdW5pdmVyc2FsLmFwcC50YXIuZ3oKTEJ2NmVOMldLNXF5SUdnSllwWWJyOU8rQldPN2ZpVXRYbVEvb0lEZ2wxVTd5RUh1NXpuOWdaTDR1ZEg3Y2w3cExXSUxodDZoWHVPSm1kN2lLcDN1QWc9PQo=",
+      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v0.2.0/EZCAD_0.2.0_universal.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNERaSEpaZURxWVBRQXpVdndUSjFNSUZoejl2SmFWQlpMR3NMUkVJZllGcjE3OHFKd3lBeFJpdlA2NGVkUlhjY25qU3o2N0R5eHFvcnFVN3RZQnpoRndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzMyNDQxCWZpbGU6RVpDQURfMC4yLjBfdW5pdmVyc2FsLmFwcC50YXIuZ3oKTEJ2NmVOMldLNXF5SUdnSllwWWJyOU8rQldPN2ZpVXRYbVEvb0lEZ2wxVTd5RUh1NXpuOWdaTDR1ZEg3Y2w3cExXSUxodDZoWHVPSm1kN2lLcDN1QWc9PQo=",
+      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v0.2.0/EZCAD_0.2.0_universal.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNExMb3YzT1VqM3FMUGZnUUMxck1wbDlKc3lTYTBJOGNJMDN5RHpKY1A2VXJmOXNSdTNLS1ZXVkQySXovc1ZELysraHQrcGhQTk5zWHBDQmxCSU10NHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzMyNDQxCWZpbGU6RVpDQURfMC4yLjBfeDY0LXNldHVwLmV4ZQpYamllR1VLL3VvbHozNml4TGtVbm1DeWRmSXFpZ2tjbGpLTFFUeGZ6NzV6QUowaTZxNlZtOE5zZ0ZodDhseGEyak5xeVdFWnY2U01LZ01RQ1FFK0xEdz09Cg==",
+      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v0.2.0/EZCAD_0.2.0_x64-setup.exe"
+    }
+  }
+}
