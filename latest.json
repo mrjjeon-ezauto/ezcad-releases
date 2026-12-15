@@ -1,19 +1,19 @@
 {
-  "version": "0.5.0",
-  "notes": "v0.5.0: 특성 팔레트(Ctrl+1), 그립 편집(신축/이동/회전/축척/대칭)",
-  "pub_date": "2026-12-15T14:14:18Z",
+  "version": "0.6.0",
+  "notes": "v0.6.0: 선종류(LT/LTSCALE), 문자 스타일(ST), 치수 스타일(D)",
+  "pub_date": "2026-12-15T14:25:54Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNENZUVFxRW55eFNjUEpoQkVpRkNMYmZKcmNkNXZUdzJSb3dtc1N2TzRVdUJ1eE9OMk4xYjAvR3FKWlVqRkZuZUsvWjlnSTlnZkZtMnlqbUh4czJTeWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ0MDU4CWZpbGU6RVpDQURfMC41LjBfdW5pdmVyc2FsLmFwcC50YXIuZ3oKNFNEdTBwN1k3YWdrRDN3eEZzb3NicW1oaGdoM2dYZVNGQkp6cUdKOEpVeUJQZkhJZkljcDNUWTA2TFZMRXRZdkloUkRiWGtLUnVuTVhLeXZwVWZVQVE9PQo=",
-      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v0.5.0/EZCAD_0.5.0_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNERiQzh5NW44Z2lrcWJ4bVIvNmUwWjRONGFlQVdCYXcyOWpqZlhHeWkwUG5tZWUrUWJmam1uYUsyNjN4M0xXeTdDcm9zbEg3eEJQRCtFVE8xM1BxekFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ0NzUzCWZpbGU6RVpDQURfMC42LjBfdW5pdmVyc2FsLmFwcC50YXIuZ3oKSW5uU2M5UWZUbGZjME1Pem0vTEFHOW1VNjliMnhrNDVxYmV1OUxTQlRhdGgyUXNpclJUa1p0M2JIdUNlbHVZMnBxNlRCL1V5NyttRnNrU2h3UFI1Qnc9PQo=",
+      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v0.6.0/EZCAD_0.6.0_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNENZUVFxRW55eFNjUEpoQkVpRkNMYmZKcmNkNXZUdzJSb3dtc1N2TzRVdUJ1eE9OMk4xYjAvR3FKWlVqRkZuZUsvWjlnSTlnZkZtMnlqbUh4czJTeWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ0MDU4CWZpbGU6RVpDQURfMC41LjBfdW5pdmVyc2FsLmFwcC50YXIuZ3oKNFNEdTBwN1k3YWdrRDN3eEZzb3NicW1oaGdoM2dYZVNGQkp6cUdKOEpVeUJQZkhJZkljcDNUWTA2TFZMRXRZdkloUkRiWGtLUnVuTVhLeXZwVWZVQVE9PQo=",
-      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v0.5.0/EZCAD_0.5.0_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNERiQzh5NW44Z2lrcWJ4bVIvNmUwWjRONGFlQVdCYXcyOWpqZlhHeWkwUG5tZWUrUWJmam1uYUsyNjN4M0xXeTdDcm9zbEg3eEJQRCtFVE8xM1BxekFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ0NzUzCWZpbGU6RVpDQURfMC42LjBfdW5pdmVyc2FsLmFwcC50YXIuZ3oKSW5uU2M5UWZUbGZjME1Pem0vTEFHOW1VNjliMnhrNDVxYmV1OUxTQlRhdGgyUXNpclJUa1p0M2JIdUNlbHVZMnBxNlRCL1V5NyttRnNrU2h3UFI1Qnc9PQo=",
+      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v0.6.0/EZCAD_0.6.0_universal.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNE1PZndyKzh2emFmY2tyVE9CY3ZEamlMRmZtQnBZWGQyZy9RbjI3djExYmphS0ZMc2wvcVZVWXZMcmN3SHZoRzJwM3UyYVhvNzZ0L3dzMnJIb21nM2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ0MDU4CWZpbGU6RVpDQURfMC41LjBfeDY0LXNldHVwLmV4ZQp2dFhsUlV0dnVkMW81eW9lQWpBeVN1a0hVY0Z2dDd0c0N5a09UKzV4ZjZHZXp3b2FiUGlMcFBnRTI1djlKVjhLelZCV01JL1BPVzd5aUp3Y3dTSW5BUT09Cg==",
-      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v0.5.0/EZCAD_0.5.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNENQM3BLZ1c3blc1UkdyTmpYMWltcGdWcWNaK2tHVnl0R3ZscEpiUkpvN0xKUkFENnVyS0RacWtzK3cvdVRleEJGNzJtT1l1dUlCTDgzM29KM2ZQZHc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ0NzU0CWZpbGU6RVpDQURfMC42LjBfeDY0LXNldHVwLmV4ZQppbFlVbWNPSkxpL2MrY2NSRXIzWFpTcTBCUTkxbkYwQk1EbnQ5cjdkT0VzOE9WU0wvc0g4bUhvaDJjV0pNT2tMSjM5MHB0Z3VRdTdJTE00UW14RStCUT09Cg==",
+      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v0.6.0/EZCAD_0.6.0_x64-setup.exe"
     }
   }
 }
