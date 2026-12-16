@@ -1,19 +1,19 @@
 {
-  "version": "1.4.0",
-  "notes": "v1.4.0: 인쇄를 AutoCAD처럼 - 설치된 프린터 선택·매수, 미리보기, 출력 영역(범위/윈도우/화면/도곽 선택/여러 윈도우/모든 도곽), 플롯 스타일·간격띄우기, 여러 장 출력(PUBLISH)",
-  "pub_date": "2026-12-16T00:08:15Z",
+  "version": "1.4.1",
+  "notes": "v1.4.1: 출력 설정을 도면에 저장(영역·순서·용지·축척·스타일·프린터). 다시 열면 그대로 불러오고, 프린터가 없으면 프린터만 다시 고르면 됩니다.",
+  "pub_date": "2026-12-16T00:40:46Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNE9ndklHejV0dVJxdi9rVUxjQys2cVIrbmlNZ0gzcGRDZHUySVZJR0sxWjUzaEpvdFVPWjFrWVZ3c2drRUdaWUNzemZDUGJQWUtZUnloRDZhL0dET3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzc5Njk1CWZpbGU6RVpDQURfMS40LjBfdW5pdmVyc2FsLmFwcC50YXIuZ3oKdG8rZHlMYTdWa0dCRHdmK2hiWXNRZ1l1SWZBYVd2bitJd3dwU09iQ1FSTnJKYzNVT0cyRFJnbVJrVWszSVlVV0RGQ2VndW9VKzJVRHBZU1JQKzJVQkE9PQo=",
-      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v1.4.0/EZCAD_1.4.0_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNEJ0dXQ4eGJSbTYvQnVOa3M4cHIydXg1RmFCZCtCVnZCRVgzL1dGTWd0MENCaVNsRVppSmU0bWxyT2hrQ3hXbGZDUFBVdVR6S01QRklRaXk2RFVkNGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzgxNjQ2CWZpbGU6RVpDQURfMS40LjFfdW5pdmVyc2FsLmFwcC50YXIuZ3oKcTlxNElocEE0T253Z2U1dytPamZwbVJPaDd6MUppQ0QrNGVCbUwwWkdFbUhPVTlmWjl6TnJOdDZpT2pxN3g2MGxGVVZXWDBlMUI0MmE1c2ZYbitrQ3c9PQo=",
+      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v1.4.1/EZCAD_1.4.1_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNE9ndklHejV0dVJxdi9rVUxjQys2cVIrbmlNZ0gzcGRDZHUySVZJR0sxWjUzaEpvdFVPWjFrWVZ3c2drRUdaWUNzemZDUGJQWUtZUnloRDZhL0dET3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzc5Njk1CWZpbGU6RVpDQURfMS40LjBfdW5pdmVyc2FsLmFwcC50YXIuZ3oKdG8rZHlMYTdWa0dCRHdmK2hiWXNRZ1l1SWZBYVd2bitJd3dwU09iQ1FSTnJKYzNVT0cyRFJnbVJrVWszSVlVV0RGQ2VndW9VKzJVRHBZU1JQKzJVQkE9PQo=",
-      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v1.4.0/EZCAD_1.4.0_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNEJ0dXQ4eGJSbTYvQnVOa3M4cHIydXg1RmFCZCtCVnZCRVgzL1dGTWd0MENCaVNsRVppSmU0bWxyT2hrQ3hXbGZDUFBVdVR6S01QRklRaXk2RFVkNGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzgxNjQ2CWZpbGU6RVpDQURfMS40LjFfdW5pdmVyc2FsLmFwcC50YXIuZ3oKcTlxNElocEE0T253Z2U1dytPamZwbVJPaDd6MUppQ0QrNGVCbUwwWkdFbUhPVTlmWjl6TnJOdDZpT2pxN3g2MGxGVVZXWDBlMUI0MmE1c2ZYbitrQ3c9PQo=",
+      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v1.4.1/EZCAD_1.4.1_universal.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNEptWDNXME44TFB1K0Y3bzdvZHg4ZmpZL1FPK0tRWjhCMHJRSitQSjJNaVJkV2crdVZVTXJERTdRR3YvVXdUODMrZGswZW1qUjZYT09kK29DckRKaUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzc5Njk1CWZpbGU6RVpDQURfMS40LjBfeDY0LXNldHVwLmV4ZQpOTmt5ZWJPTmlZUmdQTS9mL0VVQXNjdUxVK2Y3Tk9Ydkl6RFdCU3RWcmgyT05TMGZiRmZjRUdFbytwSVplVmx6YlFvYzRGNzBDSGdyaGlOUm1QeHZEQT09Cg==",
-      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v1.4.0/EZCAD_1.4.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNEVCNnV4bVNYd0VvQnNSUFNHcHphemdNT2dlN0dhb2pPWmZ6OTBrUUZNVk1CUERFMG9aeThSZVdJK3AwellJNHJ0ZDQ5NllpTVdlbUJVeWdndFdnd1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzgxNjQ2CWZpbGU6RVpDQURfMS40LjFfeDY0LXNldHVwLmV4ZQpqR1ova0lzNzJQMlEyNnhBNDRLSlVsZ3h6VHZ2L2lGSk1Rc1pZNnFYVHpzd1JVc1ppUVBnd2ljSC9sSnVzL2l4TzgwZnlCak9Jdlp0SzdQN0IxcE9BZz09Cg==",
+      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v1.4.1/EZCAD_1.4.1_x64-setup.exe"
     }
   }
 }
