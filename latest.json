@@ -1,19 +1,19 @@
 {
-  "version": "1.4.4",
-  "notes": "v1.4.4: 도곽 박스 안 글자 정렬 수정, 글자 바로 수정 중 줌/이동 시 입력창이 따라감, 큰 도면에서 수정·실행취소 속도 개선",
-  "pub_date": "2026-12-16T08:09:49Z",
+  "version": "1.5.0",
+  "notes": "큰 도면 속도·메모리 개선, 한글 도면층·블록 이름 저장 문제 수정",
+  "pub_date": "2026-12-17T15:54:12Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNEVaa3NwdElQMjhsZjRYZjExcy9QT21TTE12YnRDQTVrdVN1MGJSM28xUEZWU0Z5dnRHanRnQ3M5M0ljZVJSUnk4anNxd0dPYkk2cVNCcnZ6bWdHdHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDA4NTg5CWZpbGU6RVpDQURfMS40LjRfdW5pdmVyc2FsLmFwcC50YXIuZ3oKMXJRYTV5TnFBZ1VJS2p4ZUxzSnIxTjdyTm5BR1BOcWswZkMvL2g2OFdSZUE2UVBmRFBiaWlocHNqY2RUQzdtUDFiMWZEOFhSamhzam5KZDkzQTZ4REE9PQo=",
-      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v1.4.4/EZCAD_1.4.4_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNE5zMFdmUkhHajFNZlFQNzVVbmFaWXJxcGVMMmVLZXNaM0YzQlRnTisxTVpvV0RtU1Q1cVZrdDRWVTdTSWR4aklHbEJ6WC85Q3pGV2VwZ0wzR24vd0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTIyODUyCWZpbGU6RVpDQURfMS41LjBfdW5pdmVyc2FsLmFwcC50YXIuZ3oKM2J4TERGaW9TWCtMY3Z2SVB3MmJMaUdzaHNZVUxYWjkwYlR5elZtb215TytWMmFRb0NJdmxGNG84N1JFQmk3QVhuTXA1a1I4UjhhWW5oNnZncHlJRHc9PQo=",
+      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v1.5.0/EZCAD_1.5.0_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNEVaa3NwdElQMjhsZjRYZjExcy9QT21TTE12YnRDQTVrdVN1MGJSM28xUEZWU0Z5dnRHanRnQ3M5M0ljZVJSUnk4anNxd0dPYkk2cVNCcnZ6bWdHdHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDA4NTg5CWZpbGU6RVpDQURfMS40LjRfdW5pdmVyc2FsLmFwcC50YXIuZ3oKMXJRYTV5TnFBZ1VJS2p4ZUxzSnIxTjdyTm5BR1BOcWswZkMvL2g2OFdSZUE2UVBmRFBiaWlocHNqY2RUQzdtUDFiMWZEOFhSamhzam5KZDkzQTZ4REE9PQo=",
-      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v1.4.4/EZCAD_1.4.4_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNE5zMFdmUkhHajFNZlFQNzVVbmFaWXJxcGVMMmVLZXNaM0YzQlRnTisxTVpvV0RtU1Q1cVZrdDRWVTdTSWR4aklHbEJ6WC85Q3pGV2VwZ0wzR24vd0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTIyODUyCWZpbGU6RVpDQURfMS41LjBfdW5pdmVyc2FsLmFwcC50YXIuZ3oKM2J4TERGaW9TWCtMY3Z2SVB3MmJMaUdzaHNZVUxYWjkwYlR5elZtb215TytWMmFRb0NJdmxGNG84N1JFQmk3QVhuTXA1a1I4UjhhWW5oNnZncHlJRHc9PQo=",
+      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v1.5.0/EZCAD_1.5.0_universal.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNENpcXJnSzErWFpWekdiTFE3T1lndlJod1RPeEZOWFF5OFYzakhqRGN0ZnduYzVGdnhTTmgxcS9sVnUzb05aV21kTEs3bzR6SXphaGEyd215b3NlTWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDA4NTg5CWZpbGU6RVpDQURfMS40LjRfeDY0LXNldHVwLmV4ZQpHbFA5eEVRUjNQcFBiVkVjNnZJSmdvNFY0SU5RWU9STmROZEFPSDhPLzJLcklDVFh1a0JuaWlvQkI3RmM1TDEvVW9JMUhiOHJuUEYyYzJiRDM2d21Bdz09Cg==",
-      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v1.4.4/EZCAD_1.4.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNE0wRUsrNi82dks3alZlWlNCcjM4eEpkQ3AzNzlYdWdqRHdFUWUvVE04UmMrSnl6VU9kSnNUR1VrdDg5NDBXYXl1OEZJUFczemMybE5OVjI4T1kydFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTIyODUyCWZpbGU6RVpDQURfMS41LjBfeDY0LXNldHVwLmV4ZQorb1dhSFE0OTZ2dGwrN0tHSDdxZjFqYlVjcXp6S1hmb091UnBsc01vdnhRZld4NnVjVFNzcGM0ZDFhMDdCNWRqcC80NDFaVkxBWnJWWUplQnBmcXJEdz09Cg==",
+      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v1.5.0/EZCAD_1.5.0_x64-setup.exe"
     }
   }
 }
