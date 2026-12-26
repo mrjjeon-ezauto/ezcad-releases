@@ -1,19 +1,24 @@
 {
-  "version": "1.6.0",
-  "notes": "찾기 및 바꾸기 개선(결과 목록·하나씩/모두 바꾸기·와일드카드), F1 도움말 추가",
-  "pub_date": "2026-12-18T00:31:27Z",
+  "version": "1.6.1",
+  "notes": "태블릿 앱 자동 업데이트, 리본 도면층·색상·선종류에 실제 색 표시, 종료할 때 저장 확인, PDF 연 뒤 하단 잔상 수정",
+  "pub_date": "2026-12-26T06:57:02Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNE1neGxNTTFqckF2dHJETy81Wng2ZDU2Ti9VWUsycXNnY2tqNW4yY0hUSlBuV29adEYzR2JMTVZqVXdmWnJieFdjcTlGM2w4ZzZpdGRtZWFWVEJYa2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTUzODg3CWZpbGU6RVpDQURfMS42LjBfdW5pdmVyc2FsLmFwcC50YXIuZ3oKeUowVmlyNHkyUGxySjZGK1ZYcDhQaTBTNXdJSWN4d1pKRU5FMDh2R2dRVWsxRy9jSnN4cURIcC9FaVd3dnVxSmM2cDdjZXd0cG10QmN0aVNkWFhkRFE9PQo=",
-      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v1.6.0/EZCAD_1.6.0_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNEJpV0xWSmRWdHZtYUllNWdubXVLR2p5bmpaam41RVVSc0FCUHVVbXBqL2h0cXFwMmM5MTUvb0lPNHZLOW83VkIva2tHeGZvWnNrUFNnMVpua2pXS3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjY4MjIxCWZpbGU6RVpDQURfMS42LjFfdW5pdmVyc2FsLmFwcC50YXIuZ3oKdnFGaGtqNGhQUFdTNXJiR3ZuRXRkRjkzSllwK29DR3dLaFVUdE9uK3FLOW9hMmc5WXdDYVo5dWczamVsdERwNkhOVnpZTzMxVWl2aTRjd3FqTWUyQnc9PQo=",
+      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v1.6.1/EZCAD_1.6.1_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNE1neGxNTTFqckF2dHJETy81Wng2ZDU2Ti9VWUsycXNnY2tqNW4yY0hUSlBuV29adEYzR2JMTVZqVXdmWnJieFdjcTlGM2w4ZzZpdGRtZWFWVEJYa2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTUzODg3CWZpbGU6RVpDQURfMS42LjBfdW5pdmVyc2FsLmFwcC50YXIuZ3oKeUowVmlyNHkyUGxySjZGK1ZYcDhQaTBTNXdJSWN4d1pKRU5FMDh2R2dRVWsxRy9jSnN4cURIcC9FaVd3dnVxSmM2cDdjZXd0cG10QmN0aVNkWFhkRFE9PQo=",
-      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v1.6.0/EZCAD_1.6.0_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNEJpV0xWSmRWdHZtYUllNWdubXVLR2p5bmpaam41RVVSc0FCUHVVbXBqL2h0cXFwMmM5MTUvb0lPNHZLOW83VkIva2tHeGZvWnNrUFNnMVpua2pXS3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjY4MjIxCWZpbGU6RVpDQURfMS42LjFfdW5pdmVyc2FsLmFwcC50YXIuZ3oKdnFGaGtqNGhQUFdTNXJiR3ZuRXRkRjkzSllwK29DR3dLaFVUdE9uK3FLOW9hMmc5WXdDYVo5dWczamVsdERwNkhOVnpZTzMxVWl2aTRjd3FqTWUyQnc9PQo=",
+      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v1.6.1/EZCAD_1.6.1_universal.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNE5oSWNhdWxVTFRwa2h2bkF0U3UxMjNOT2grREYvbzhESXFObHVSYjFtWEZ0bW8xellzZ0hMQzBvajlyU29CV3NmSFR0MU9McFNEaWlJVUFQeHlJcVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTUzODg3CWZpbGU6RVpDQURfMS42LjBfeDY0LXNldHVwLmV4ZQpXR0hEV245TzlzL2dsRlVFeXY3TjNIUTFmbHgza0UvUXgzc0J2bmhwUnpreGg5QmozNVNHcERDK0FrbFpMR1VNOVRPdk95bGo3ZmpHVGRTWjBuTllBZz09Cg==",
-      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v1.6.0/EZCAD_1.6.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNE9NTnp4VVp4cWZpRklwdklsSlVCaXM2QzRjb294NVByUEVrUU85MlByelZXRDJ5aWhjY1NYNjFRUWNaTXN2TEFQT0ZaNGxQejRKQzZFUVdUcnZsT0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjY4MjIyCWZpbGU6RVpDQURfMS42LjFfeDY0LXNldHVwLmV4ZQorZG1FOXJXbUlYcW51Y01sL2ZidVJ3QktnWGNXdkFqd05yNm8rR21pb1NUQXJaSU9vU1ZTVFFCdzVTekgxdU9oc3J0SkE4aU5zRWNtczRCOHJvQlJBQT09Cg==",
+      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v1.6.1/EZCAD_1.6.1_x64-setup.exe"
     }
+  },
+  "android": {
+    "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v1.6.1/EZCAD_1.6.1_android.apk",
+    "sha256": "b49749346e87298ea5799a2fd05651270d1a3d6491061410af2f9d65e7981f59",
+    "size": 17687353
   }
 }
