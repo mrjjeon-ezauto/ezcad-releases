@@ -1,24 +1,24 @@
 {
-  "version": "1.6.2",
-  "notes": "태블릿에서 상태 표시줄·작업 표시줄·화면 키보드가 메뉴와 명령줄을 가리던 문제 수정, 세로 화면에서 상단 메뉴 글자 잘림 수정",
-  "pub_date": "2026-12-26T07:40:38Z",
+  "version": "1.7.0",
+  "notes": "원·호·타원·다각형을 그리는 방법과 해치 무늬를 그림으로 선택, 신축·회전·축척·모깎기 오류 수정, 여러 줄 문자와 지시선 개선, 도움말(F1) 보강",
+  "pub_date": "2026-12-28T12:21:45Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNEYzTmw5bmxYaGE1bjUxUEROeWxBTVh0c2pmVmtXVXcwc242SkxoMjFvOE1iTktQdzFnMjBBN2dtam9qcTlPYmV5L3FuQk5PQWFaaUd2ZWxZU1lvQ3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjcwODM4CWZpbGU6RVpDQURfMS42LjJfdW5pdmVyc2FsLmFwcC50YXIuZ3oKZndvMTlkdzVtNWwwcWhqTFlpVkNhQnl1LzdXbWJGODZRZ3phVi82TjZYbFpSeXJzbk5CeTNDc1FRV1IrRjRWczZOanJ4VXgzMHNRVGNZZC9VVTZBQ3c9PQo=",
-      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v1.6.2/EZCAD_1.6.2_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNEc1dm9RdHBZT1lXREVnVnplc2M5L1Q2aG1wWTJmWWNmUWoyNU96cjdqbXhVbFF2c3BVSDR3NEhlVUpkQTBWOVJwUHEyUXpJZ1hIZDdvbXFvRU1scmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDYwNTA1CWZpbGU6RVpDQURfMS43LjBfdW5pdmVyc2FsLmFwcC50YXIuZ3oKYW9CNjFhd0p5eDJBcGRTM3QwdjBmNWFUcXpicUxwYnVMbWltZXBYQWlER0hITkFIbzBNc1JqZlJxZ0xkZXh3cmhPSEh0YW44bGcrQmhvNTlVSnhHQVE9PQo=",
+      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v1.7.0/EZCAD_1.7.0_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNEYzTmw5bmxYaGE1bjUxUEROeWxBTVh0c2pmVmtXVXcwc242SkxoMjFvOE1iTktQdzFnMjBBN2dtam9qcTlPYmV5L3FuQk5PQWFaaUd2ZWxZU1lvQ3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjcwODM4CWZpbGU6RVpDQURfMS42LjJfdW5pdmVyc2FsLmFwcC50YXIuZ3oKZndvMTlkdzVtNWwwcWhqTFlpVkNhQnl1LzdXbWJGODZRZ3phVi82TjZYbFpSeXJzbk5CeTNDc1FRV1IrRjRWczZOanJ4VXgzMHNRVGNZZC9VVTZBQ3c9PQo=",
-      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v1.6.2/EZCAD_1.6.2_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNEc1dm9RdHBZT1lXREVnVnplc2M5L1Q2aG1wWTJmWWNmUWoyNU96cjdqbXhVbFF2c3BVSDR3NEhlVUpkQTBWOVJwUHEyUXpJZ1hIZDdvbXFvRU1scmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDYwNTA1CWZpbGU6RVpDQURfMS43LjBfdW5pdmVyc2FsLmFwcC50YXIuZ3oKYW9CNjFhd0p5eDJBcGRTM3QwdjBmNWFUcXpicUxwYnVMbWltZXBYQWlER0hITkFIbzBNc1JqZlJxZ0xkZXh3cmhPSEh0YW44bGcrQmhvNTlVSnhHQVE9PQo=",
+      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v1.7.0/EZCAD_1.7.0_universal.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNFA1Nko5WmxEN1F0TWo5MmFReDNhUE05K2tTQnZYSlJZUWJVOVdYWVZUM2FpemdnMCtPQTZLL0RRSy95R1YrTDJVR05VNGR6WWZKTlBUNS94OUcwZ2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjcwODM4CWZpbGU6RVpDQURfMS42LjJfeDY0LXNldHVwLmV4ZQpaaEpCRzVDTkdQZGNPQmdQZE9VZSt3VExtUmMxYlpBZU5URFdjSDlCcWdVVEEzVXhkU0lVZzJHWEE3d1ZvcWZON0tHaWFpS0ZnSnQ5ajR6UnZteENBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v1.6.2/EZCAD_1.6.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNE1QN212Y3IzSHVEWkl3MEFqU2k1WWNkS0RkeURqNVdQSnB2NDdsb0grYjVkaS9EclVzL3lqM2htQ2xSWTBYNFNDSjI3NnVnRDhzZGFXNnNhOUxTakFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDYwNTA1CWZpbGU6RVpDQURfMS43LjBfeDY0LXNldHVwLmV4ZQp0T0I2UTlQYlByL0orM09lMzhCVjVhUVByYmppaWVCd1licW95Z1pBRXJxZmhsOExUREsreDhvYVAwd2IxTzNKYm16UUkrblZiZ0kzVitydXhNc0xEZz09Cg==",
+      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v1.7.0/EZCAD_1.7.0_x64-setup.exe"
     }
   },
   "android": {
-    "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v1.6.2/EZCAD_1.6.2_android.apk",
-    "sha256": "66100c069925b92d8bec12e43ee7d7e53423342acfb8c0ed97e0e032471d27cf",
-    "size": 17687481
+    "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v1.7.0/EZCAD_1.7.0_android.apk",
+    "sha256": "2d590a249b1cd8d5947c0d09f45ca298e662a3aa85e47a348ddc54aac44539fd",
+    "size": 17718393
   }
 }
