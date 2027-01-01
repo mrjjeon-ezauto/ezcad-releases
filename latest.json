@@ -14,6 +14,10 @@
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNE1jTk1rNUlmZUZHdDV6TzR1ejQ4WnJabFpndGk2ejFHYkpRNno2ZWdTQUdlMW41eklRaERNTlZkZkozVE52ZHJQcUx2andHVWN0NFFzdlRLTEhEVGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzY4MDY5CWZpbGU6RVpDQURfMS43LjFfeDY0LXNldHVwLmV4ZQphanpFVmZUYklxZ0xxME5ld3c0b3pSeVpiWDV4amh0OGdwUWdNTUtDRDVlREp6allHb0pMMlhuWWdSbC9EVkV1Rll6eVVacS9NcWZjNFp2RnRMS2ZBZz09Cg==",
       "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v1.7.1/EZCAD_1.7.1_x64-setup.exe"
+    },
+    "linux-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdStLUzkyTnVaNEdJTzcydEx0OGcwYisyMHNoWlFLMzNQVkV4WmM1REx1STduYkJNclNyd0tPVy9DdDQxWVZLdGRyMWFCVFZtQnhybUxndlJpWi9OblF3U285cGtSMndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzY4NDkzCWZpbGU6RVpDQURfMS43LjFfYW1kNjQuZGViCi9obFMxR0ZaYWc4WnA3QzdxTGVjNEVCMCtYbmpZZE9FWnA1dERabGpyeHZPbUlYTVVFeHNFZi9DczhwY0xCRVNteXNUMTFGdlMyWHBnSDdkT3UxaUN3PT0K",
+      "url": "https://raw.githubusercontent.com/mrjjeon-ezauto/ezcad-releases/main/releases/v1.7.1/EZCAD_1.7.1_amd64.deb"
     }
   },
   "android": {
